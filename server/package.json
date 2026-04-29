@@ -3,12 +3,13 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "bun run --watch src/index.ts",
-    "start": "bun run src/index.ts"
+    "dev": "bun run --env-file ../.env --watch src/index.ts",
+    "start": "bun run --env-file ../.env src/index.ts"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.45.0",
     "@anthropic-ai/sdk": "^0.32.0",
+    "croner": "^9.0.0",
     "hono": "^4.6.0"
   },
   "devDependencies": {
